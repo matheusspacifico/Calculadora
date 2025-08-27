@@ -19,8 +19,15 @@ class MainActivity : AppCompatActivity() {
 
     private lateinit var keys: List<Button>
 
-    private fun handleButtonClick(value: String): Unit {
+    private fun updateDisplay(value: String) {
+        amb.display.text = value
+    }
+    private fun handleButtonClick(key: Button): Unit {
+        updateDisplay(key.id.toString())
 
+//        if (key.id.toString().contains("operator")) {
+//
+//        }
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -29,10 +36,10 @@ class MainActivity : AppCompatActivity() {
         with(amb) {
             setContentView(root)
 
-            keys = listOf(button0, button1, button2, button3, button4, button5, button6, button7, button8, button9, buttonPlus, buttonMinus, buttonMultiply, buttonDivide)
+            keys = listOf(button0, button1, button2, button3, button4, button5, button6, button7, button8, button9, operatorPlus, operatorMinus, operatorMultiply, operatorDivide, decimal, calculate, clear)
 
             for (key: Button in keys) {
-                key.setOnClickListener { handleButtonClick(key.text.toString()) }
+                key.setOnClickListener { handleButtonClick(it as Button) }
             }
 
 
