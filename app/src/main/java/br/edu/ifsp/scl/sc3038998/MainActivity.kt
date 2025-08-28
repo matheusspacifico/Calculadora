@@ -62,7 +62,7 @@ class MainActivity : AppCompatActivity() {
 
         if (finalCurr == null || finalPrev == null || operator == null) return
 
-        var result = 0.0
+        var result: Double
 
         when (operator) {
             "+" -> result = finalPrev + finalCurr
