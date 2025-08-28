@@ -22,14 +22,17 @@ class MainActivity : AppCompatActivity() {
     private fun updateDisplay(value: String) {
         amb.display.text = value
     }
-    private fun handleButtonClick(tag: String) {
+    private fun handleButtonClick(key: Button) {
+        val tag = key.tag.toString()
+        val value = key.text.toString()
+
         when (tag) {
-            "operator" -> handleOperator(tag)
+            "operator" -> handleOperator(value)
             "decimal" -> addDecimal()
             "clear" -> clearDisplay()
             "backspace" -> undoDigit()
             "calculate" -> calculateResult()
-            else -> addNumber(tag)
+            else -> addNumber(value)
         }
     }
 
@@ -66,7 +69,7 @@ class MainActivity : AppCompatActivity() {
             keys = listOf(button0, button1, button2, button3, button4, button5, button6, button7, button8, button9, operatorPlus, operatorMinus, operatorMultiply, operatorDivide, decimal, calculate, clear, backspace)
 
             for (key: Button in keys) {
-                key.setOnClickListener { handleButtonClick(key.tag.toString()) }
+                key.setOnClickListener { handleButtonClick(it as Button) }
             }
 
 
