@@ -242,7 +242,7 @@
             android:tag="clear"
             android:textSize="32sp"
             android:backgroundTint="#30363d"
-            android:textColor="#f0f6fc"/>
+            android:textColor="#da3633"/>
 
         <Button
             android:id="@+id/button0"
