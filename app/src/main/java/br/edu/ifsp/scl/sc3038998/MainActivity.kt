@@ -57,7 +57,10 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun addNumber(num: String) {
+        if (currInput == "0") currInput = num
+        else currInput += num
 
+        updateDisplay(currInput)
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
