@@ -59,7 +59,8 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun undoDigit() {
-
+        currInput = currInput.dropLast(1)
+        updateDisplay(currInput)
     }
 
     private fun calculateResult() {
