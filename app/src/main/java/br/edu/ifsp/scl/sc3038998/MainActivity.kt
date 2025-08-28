@@ -22,12 +22,39 @@ class MainActivity : AppCompatActivity() {
     private fun updateDisplay(value: String) {
         amb.display.text = value
     }
-    private fun handleButtonClick(key: Button): Unit {
-        updateDisplay(key.id.toString())
+    private fun handleButtonClick(tag: String) {
+        when (tag) {
+            "operator" -> handleOperator(tag)
+            "decimal" -> addDecimal()
+            "clear" -> clearDisplay()
+            "backspace" -> undoDigit()
+            "calculate" -> calculateResult()
+            else -> addNumber(tag)
+        }
+    }
 
-//        if (key.id.toString().contains("operator")) {
-//
-//        }
+    private fun handleOperator(operator: String) {
+
+    }
+
+    private fun addDecimal() {
+
+    }
+
+    private fun clearDisplay() {
+
+    }
+
+    private fun undoDigit() {
+
+    }
+
+    private fun calculateResult() {
+
+    }
+
+    private fun addNumber(num: String) {
+
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -36,10 +63,10 @@ class MainActivity : AppCompatActivity() {
         with(amb) {
             setContentView(root)
 
-            keys = listOf(button0, button1, button2, button3, button4, button5, button6, button7, button8, button9, operatorPlus, operatorMinus, operatorMultiply, operatorDivide, decimal, calculate, clear)
+            keys = listOf(button0, button1, button2, button3, button4, button5, button6, button7, button8, button9, operatorPlus, operatorMinus, operatorMultiply, operatorDivide, decimal, calculate, clear, backspace)
 
             for (key: Button in keys) {
-                key.setOnClickListener { handleButtonClick(it as Button) }
+                key.setOnClickListener { handleButtonClick(key.tag.toString()) }
             }
 
 
