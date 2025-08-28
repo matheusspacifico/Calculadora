@@ -34,6 +34,7 @@
 
     <LinearLayout
         android:id="@+id/fifthRow"
+        style="?android:attr/buttonBarStyle"
         android:layout_width="409dp"
         android:layout_height="102dp"
         android:orientation="horizontal"
@@ -43,6 +44,7 @@
 
         <Button
             android:id="@+id/backspace"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="3"
@@ -50,10 +52,11 @@
             android:tag="backspace"
             android:textSize="32sp"
             android:backgroundTint="#30363d"
-            android:textColor="#58a6ff"/>
+            android:textColor="#58a6ff" />
 
         <Button
             android:id="@+id/operatorDivide"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -67,6 +70,7 @@
 
     <LinearLayout
         android:id="@+id/fourthRow"
+        style="?android:attr/buttonBarStyle"
         android:layout_width="409dp"
         android:layout_height="102dp"
         android:orientation="horizontal"
@@ -76,6 +80,7 @@
 
         <Button
             android:id="@+id/button1"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -83,10 +88,11 @@
             android:tag="number"
             android:textSize="32sp"
             android:backgroundTint="#30363d"
-            android:textColor="#f0f6fc"/>
+            android:textColor="#f0f6fc" />
 
         <Button
             android:id="@+id/button2"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -94,10 +100,11 @@
             android:tag="number"
             android:textSize="32sp"
             android:backgroundTint="#30363d"
-            android:textColor="#f0f6fc"/>
+            android:textColor="#f0f6fc" />
 
         <Button
             android:id="@+id/button3"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -105,10 +112,11 @@
             android:tag="number"
             android:textSize="32sp"
             android:backgroundTint="#30363d"
-            android:textColor="#f0f6fc"/>
+            android:textColor="#f0f6fc" />
 
         <Button
             android:id="@+id/operatorMultiply"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -121,6 +129,7 @@
 
     <LinearLayout
         android:id="@+id/thirdRow"
+        style="?android:attr/buttonBarStyle"
         android:layout_width="409dp"
         android:layout_height="102dp"
         android:orientation="horizontal"
@@ -130,6 +139,7 @@
 
         <Button
             android:id="@+id/button4"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -137,10 +147,11 @@
             android:tag="number"
             android:textSize="32sp"
             android:backgroundTint="#30363d"
-            android:textColor="#f0f6fc"/>
+            android:textColor="#f0f6fc" />
 
         <Button
             android:id="@+id/button5"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -148,10 +159,11 @@
             android:tag="number"
             android:textSize="32sp"
             android:backgroundTint="#30363d"
-            android:textColor="#f0f6fc"/>
+            android:textColor="#f0f6fc" />
 
         <Button
             android:id="@+id/button6"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -159,10 +171,11 @@
             android:tag="number"
             android:textSize="32sp"
             android:backgroundTint="#30363d"
-            android:textColor="#f0f6fc"/>
+            android:textColor="#f0f6fc" />
 
         <Button
             android:id="@+id/operatorMinus"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -175,6 +188,7 @@
 
     <LinearLayout
         android:id="@+id/secondRow"
+        style="?android:attr/buttonBarStyle"
         android:layout_width="409dp"
         android:layout_height="102dp"
         android:orientation="horizontal"
@@ -184,6 +198,7 @@
 
         <Button
             android:id="@+id/button7"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -191,10 +206,11 @@
             android:tag="number"
             android:textSize="32sp"
             android:backgroundTint="#30363d"
-            android:textColor="#f0f6fc"/>
+            android:textColor="#f0f6fc" />
 
         <Button
             android:id="@+id/button8"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -202,10 +218,11 @@
             android:tag="number"
             android:textSize="32sp"
             android:backgroundTint="#30363d"
-            android:textColor="#f0f6fc"/>
+            android:textColor="#f0f6fc" />
 
         <Button
             android:id="@+id/button9"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -213,10 +230,11 @@
             android:tag="number"
             android:textSize="32sp"
             android:backgroundTint="#30363d"
-            android:textColor="#f0f6fc"/>
+            android:textColor="#f0f6fc" />
 
         <Button
             android:id="@+id/operatorPlus"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -229,6 +247,7 @@
 
     <LinearLayout
         android:id="@+id/firstRow"
+        style="?android:attr/buttonBarStyle"
         android:layout_width="409dp"
         android:layout_height="102dp"
         android:orientation="horizontal"
@@ -238,6 +257,7 @@
 
         <Button
             android:id="@+id/clear"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -245,10 +265,11 @@
             android:tag="clear"
             android:textSize="32sp"
             android:backgroundTint="#30363d"
-            android:textColor="#da3633"/>
+            android:textColor="#da3633" />
 
         <Button
             android:id="@+id/button0"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -256,10 +277,11 @@
             android:tag="number"
             android:textSize="32sp"
             android:backgroundTint="#30363d"
-            android:textColor="#f0f6fc"/>
+            android:textColor="#f0f6fc" />
 
         <Button
             android:id="@+id/decimal"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
@@ -267,10 +289,11 @@
             android:tag="decimal"
             android:textSize="32sp"
             android:backgroundTint="#30363d"
-            android:textColor="#f0f6fc"/>
+            android:textColor="#f0f6fc" />
 
         <Button
             android:id="@+id/calculate"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
