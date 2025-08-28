@@ -23,8 +23,8 @@ class MainActivity : AppCompatActivity() {
         amb.display.text = value
     }
     private fun handleButtonClick(key: Button) {
-        val tag = key.tag.toString()
-        val value = key.text.toString()
+        val tag: String = key.tag.toString()
+        val value: String = key.text.toString()
 
         when (tag) {
             "operator" -> handleOperator(value)
