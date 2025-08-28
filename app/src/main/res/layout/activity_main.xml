@@ -8,6 +8,9 @@
     tools:context=".MainActivity"
     android:background="#0d1117">
 
+    <!-- The color palette used was "GitHub Primer CSS ( Dark Mode ) -->
+    <!-- You can find it here: https://copy-paste-css.com/color-palettes -->
+
     <TextView
         android:id="@+id/display"
         android:layout_width="match_parent"
