@@ -72,7 +72,7 @@ class MainActivity : AppCompatActivity() {
             }
         }
 
-        currInput = result.toString()
+        currInput = if (result % 1.0 == 0.0) result.toInt().toString() else result.toString()
         operator = null;
         prevInput = "";
 
