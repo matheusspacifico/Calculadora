@@ -45,7 +45,8 @@
             android:layout_weight="3"
             android:text="@string/backspace"
             android:tag="backspace"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
 
         <Button
             android:id="@+id/operatorDivide"
@@ -54,7 +55,8 @@
             android:layout_weight="1"
             android:text="@string/divide"
             android:tag="operator"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
     </LinearLayout>
 
 
@@ -74,7 +76,8 @@
             android:layout_weight="1"
             android:text="@string/_1"
             android:tag="number"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
 
         <Button
             android:id="@+id/button2"
@@ -83,7 +86,8 @@
             android:layout_weight="1"
             android:text="@string/_2"
             android:tag="number"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
 
         <Button
             android:id="@+id/button3"
@@ -92,7 +96,8 @@
             android:layout_weight="1"
             android:text="@string/_3"
             android:tag="number"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
 
         <Button
             android:id="@+id/operatorMultiply"
@@ -101,7 +106,8 @@
             android:layout_weight="1"
             android:text="@string/multiply"
             android:tag="operator"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
     </LinearLayout>
 
     <LinearLayout
@@ -120,7 +126,8 @@
             android:layout_weight="1"
             android:text="@string/_4"
             android:tag="number"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
 
         <Button
             android:id="@+id/button5"
@@ -129,7 +136,8 @@
             android:layout_weight="1"
             android:text="@string/_5"
             android:tag="number"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
 
         <Button
             android:id="@+id/button6"
@@ -138,7 +146,8 @@
             android:layout_weight="1"
             android:text="@string/_6"
             android:tag="number"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
 
         <Button
             android:id="@+id/operatorMinus"
@@ -147,7 +156,8 @@
             android:layout_weight="1"
             android:text="@string/minus"
             android:tag="operator"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
     </LinearLayout>
 
     <LinearLayout
@@ -166,7 +176,8 @@
             android:layout_weight="1"
             android:text="@string/_7"
             android:tag="number"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
 
         <Button
             android:id="@+id/button8"
@@ -175,7 +186,8 @@
             android:layout_weight="1"
             android:text="@string/_8"
             android:tag="number"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
 
         <Button
             android:id="@+id/button9"
@@ -184,7 +196,8 @@
             android:layout_weight="1"
             android:text="@string/_9"
             android:tag="number"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
 
         <Button
             android:id="@+id/operatorPlus"
@@ -193,7 +206,8 @@
             android:layout_weight="1"
             android:text="@string/plus"
             android:tag="operator"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
     </LinearLayout>
 
     <LinearLayout
@@ -212,7 +226,8 @@
             android:layout_weight="1"
             android:text="@string/c"
             android:tag="clear"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
 
         <Button
             android:id="@+id/button0"
@@ -221,7 +236,8 @@
             android:layout_weight="1"
             android:text="@string/_0"
             android:tag="number"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
 
         <Button
             android:id="@+id/decimal"
@@ -230,7 +246,8 @@
             android:layout_weight="1"
             android:text="@string/dot"
             android:tag="decimal"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
 
         <Button
             android:id="@+id/calculate"
@@ -239,7 +256,8 @@
             android:layout_weight="1"
             android:text="@string/equals"
             android:tag="calculate"
-            android:textSize="32sp"/>
+            android:textSize="32sp"
+            android:backgroundTint="#30363d"/>
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
