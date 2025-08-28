@@ -36,8 +36,12 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    private fun handleOperator(operator: String) {
+    private fun handleOperator(op: String) {
+        if (currInput.isBlank()) return
 
+        operator = op
+        prevInput = currInput
+        currInput = ""
     }
 
     private fun addDecimal() {
