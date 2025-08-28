@@ -57,10 +57,12 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun calculateResult() {
-        var result = 0.0
+        val finalCurr: Double? = currInput.toDoubleOrNull()
+        val finalPrev: Double? = prevInput.toDoubleOrNull()
 
-        val finalCurr: Double = currInput.toDouble()
-        val finalPrev: Double = prevInput.toDouble()
+        if (finalCurr == null || finalPrev == null || operator == null) return
+
+        var result = 0.0
 
         when (operator) {
             "+" -> result = finalPrev + finalCurr
