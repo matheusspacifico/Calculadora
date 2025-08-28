@@ -72,9 +72,9 @@ class MainActivity : AppCompatActivity() {
         var result: Double
 
         when (operator) {
-            "+" -> result = finalPrev + finalCurr
-            "-" -> result = finalPrev - finalCurr
-            "X" -> result = finalPrev * finalCurr
+            getString(R.string.plus) -> result = finalPrev + finalCurr
+            getString(R.string.minus) -> result = finalPrev - finalCurr
+            getString(R.string.multiply) -> result = finalPrev * finalCurr
             else -> {
                 if (finalCurr == 0.0) {
                     updateDisplay("Error!")
