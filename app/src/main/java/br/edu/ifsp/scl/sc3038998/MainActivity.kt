@@ -57,7 +57,26 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun calculateResult() {
+        var result = 0.0
 
+        val finalCurr: Double = currInput.toDouble()
+        val finalPrev: Double = prevInput.toDouble()
+
+        when (operator) {
+            "+" -> result = finalPrev + finalCurr
+            "-" -> result = finalPrev - finalCurr
+            "X" -> result = finalPrev * finalCurr
+            else -> {
+                if (finalCurr == 0.0) updateDisplay("Error!")
+                else result = finalPrev / finalCurr
+            }
+        }
+
+        currInput = result.toString()
+        operator = null;
+        prevInput = "";
+
+        updateDisplay(currInput)
     }
 
     private fun addNumber(num: String) {
