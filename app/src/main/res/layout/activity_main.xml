@@ -79,7 +79,8 @@
             android:text="@string/_1"
             android:tag="number"
             android:textSize="32sp"
-            android:backgroundTint="#30363d"/>
+            android:backgroundTint="#30363d"
+            android:textColor="#f0f6fc"/>
 
         <Button
             android:id="@+id/button2"
@@ -89,7 +90,8 @@
             android:text="@string/_2"
             android:tag="number"
             android:textSize="32sp"
-            android:backgroundTint="#30363d"/>
+            android:backgroundTint="#30363d"
+            android:textColor="#f0f6fc"/>
 
         <Button
             android:id="@+id/button3"
@@ -99,7 +101,8 @@
             android:text="@string/_3"
             android:tag="number"
             android:textSize="32sp"
-            android:backgroundTint="#30363d"/>
+            android:backgroundTint="#30363d"
+            android:textColor="#f0f6fc"/>
 
         <Button
             android:id="@+id/operatorMultiply"
@@ -130,7 +133,8 @@
             android:text="@string/_4"
             android:tag="number"
             android:textSize="32sp"
-            android:backgroundTint="#30363d"/>
+            android:backgroundTint="#30363d"
+            android:textColor="#f0f6fc"/>
 
         <Button
             android:id="@+id/button5"
@@ -140,7 +144,8 @@
             android:text="@string/_5"
             android:tag="number"
             android:textSize="32sp"
-            android:backgroundTint="#30363d"/>
+            android:backgroundTint="#30363d"
+            android:textColor="#f0f6fc"/>
 
         <Button
             android:id="@+id/button6"
@@ -150,7 +155,8 @@
             android:text="@string/_6"
             android:tag="number"
             android:textSize="32sp"
-            android:backgroundTint="#30363d"/>
+            android:backgroundTint="#30363d"
+            android:textColor="#f0f6fc"/>
 
         <Button
             android:id="@+id/operatorMinus"
@@ -181,7 +187,8 @@
             android:text="@string/_7"
             android:tag="number"
             android:textSize="32sp"
-            android:backgroundTint="#30363d"/>
+            android:backgroundTint="#30363d"
+            android:textColor="#f0f6fc"/>
 
         <Button
             android:id="@+id/button8"
@@ -191,7 +198,8 @@
             android:text="@string/_8"
             android:tag="number"
             android:textSize="32sp"
-            android:backgroundTint="#30363d"/>
+            android:backgroundTint="#30363d"
+            android:textColor="#f0f6fc"/>
 
         <Button
             android:id="@+id/button9"
@@ -201,7 +209,8 @@
             android:text="@string/_9"
             android:tag="number"
             android:textSize="32sp"
-            android:backgroundTint="#30363d"/>
+            android:backgroundTint="#30363d"
+            android:textColor="#f0f6fc"/>
 
         <Button
             android:id="@+id/operatorPlus"
@@ -232,7 +241,8 @@
             android:text="@string/c"
             android:tag="clear"
             android:textSize="32sp"
-            android:backgroundTint="#30363d"/>
+            android:backgroundTint="#30363d"
+            android:textColor="#f0f6fc"/>
 
         <Button
             android:id="@+id/button0"
@@ -242,7 +252,8 @@
             android:text="@string/_0"
             android:tag="number"
             android:textSize="32sp"
-            android:backgroundTint="#30363d"/>
+            android:backgroundTint="#30363d"
+            android:textColor="#f0f6fc"/>
 
         <Button
             android:id="@+id/decimal"
@@ -252,7 +263,8 @@
             android:text="@string/dot"
             android:tag="decimal"
             android:textSize="32sp"
-            android:backgroundTint="#30363d"/>
+            android:backgroundTint="#30363d"
+            android:textColor="#f0f6fc"/>
 
         <Button
             android:id="@+id/calculate"
