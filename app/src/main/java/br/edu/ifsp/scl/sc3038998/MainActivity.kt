@@ -84,7 +84,7 @@ class MainActivity : AppCompatActivity() {
             }
         }
 
-        if (result > Int.MAX_VALUE || result < Int.MAX_VALUE) {
+        if (result > Int.MAX_VALUE || result < Int.MIN_VALUE) {
             updateDisplay("Limit exceeded!")
             currInput = ""
             prevInput = ""
