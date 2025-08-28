@@ -77,7 +77,7 @@ class MainActivity : AppCompatActivity() {
             getString(R.string.multiply) -> result = finalPrev * finalCurr
             else -> {
                 if (finalCurr == 0.0) {
-                    updateDisplay("Error!")
+                    updateDisplay("Can't divide by zero!")
                     currInput = ""
                     prevInput = ""
                     operator = null
