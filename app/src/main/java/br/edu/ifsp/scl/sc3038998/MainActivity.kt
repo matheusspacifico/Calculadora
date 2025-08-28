@@ -112,8 +112,6 @@ class MainActivity : AppCompatActivity() {
             for (key: Button in keys) {
                 key.setOnClickListener { handleButtonClick(it as Button) }
             }
-
-
         }
     }
 }
