@@ -69,7 +69,13 @@ class MainActivity : AppCompatActivity() {
             "-" -> result = finalPrev - finalCurr
             "X" -> result = finalPrev * finalCurr
             else -> {
-                if (finalCurr == 0.0) updateDisplay("Error!")
+                if (finalCurr == 0.0) {
+                    updateDisplay("Error!")
+                    currInput = ""
+                    prevInput = ""
+                    operator = null
+                    return
+                }
                 else result = finalPrev / finalCurr
             }
         }
