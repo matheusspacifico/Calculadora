@@ -2,10 +2,7 @@ package br.edu.ifsp.scl.sc3038998
 
 import android.os.Bundle
 import android.widget.Button
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 import br.edu.ifsp.scl.sc3038998.databinding.ActivityMainBinding
 
 class MainActivity : AppCompatActivity() {
@@ -13,9 +10,9 @@ class MainActivity : AppCompatActivity() {
         ActivityMainBinding.inflate(layoutInflater)
     }
 
-    private var currInput: String = "";
-    private var prevInput: String = "";
-    private var operator: String? = null;
+    private var currInput: String = ""
+    private var prevInput: String = ""
+    private var operator: String? = null
 
     private lateinit var keys: List<Button>
 
@@ -96,8 +93,8 @@ class MainActivity : AppCompatActivity() {
         }
 
         currInput = if (result % 1.0 == 0.0) result.toInt().toString() else result.toString()
-        operator = null;
-        prevInput = "";
+        operator = null
+        prevInput = ""
 
         updateDisplay(currInput)
     }
