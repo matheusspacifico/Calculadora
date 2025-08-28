@@ -20,7 +20,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var keys: List<Button>
 
     private fun updateDisplay(value: String) {
-        amb.display.text = value
+        amb.display.text = value.ifBlank { "0" }
     }
     private fun handleButtonClick(key: Button) {
         val tag: String = key.tag.toString()
