@@ -52,7 +52,10 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun clearDisplay() {
-
+        currInput = ""
+        prevInput = ""
+        operator = null
+        updateDisplay("0")
     }
 
     private fun undoDigit() {
