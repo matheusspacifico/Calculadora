@@ -45,7 +45,10 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun addDecimal() {
+        if (currInput.contains(".")) return
 
+        currInput += "."
+        updateDisplay(currInput)
     }
 
     private fun clearDisplay() {
