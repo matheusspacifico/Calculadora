@@ -262,7 +262,8 @@
             android:text="@string/equals"
             android:tag="calculate"
             android:textSize="32sp"
-            android:backgroundTint="#30363d"/>
+            android:textColor="#0d1117"
+            android:backgroundTint="#58a6ff"/>
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
